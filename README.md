@@ -1,6 +1,6 @@
 ### Christopher Zheyu Li
 
-Data analyst. I clean, reconcile and report on data. MS Data Science at CU Boulder (expected July 2027); BS Quantitative Sciences, Emory.
+Data engineering and data science. I build data pipelines and data-quality checks in SQL and Python. MS Data Science at CU Boulder (expected May 2027); BS Quantitative Sciences, Emory.
 
 - **Crossing-risk study** — retrospective benchmark on 1.5M crossing-years of public FRA records. Independent and AI-assisted; limits documented. [Write-up](https://zheyuli.com/work/crossing-risk/)
 - **Customer segmentation and lifetime value** — R and SQL on a simulated retail dataset (course project). [Repository](https://github.com/Christopherligeorge/Market-Segmentation-Model)
